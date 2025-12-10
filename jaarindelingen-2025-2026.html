@@ -1,0 +1,425 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Jaarindelingen 2025-2026 – KdG</title>
+
+<style>
+/* ============================================
+   BASISLAY-OUT
+   ============================================ */
+
+.jaarplanning-wrapper {
+  max-width: 940px;
+  margin: 0 auto;
+}
+
+.jaarblok {
+  margin-bottom: 4rem;
+}
+
+.table-responsive {
+  width: 100%;
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 8px 10px;
+  border-bottom: 3px solid #ffffff;
+  text-align: left;
+}
+
+thead th {
+  font-weight: 900;
+}
+
+/* ============================================
+   KLEUREN PER ACTIVITEIT (KdG-palet)
+   ============================================ */
+
+:root {
+  --color-lesweek-bg:      #e6f0f0;
+  --color-lesweek-text:    #000000;
+
+  --color-vakantie-bg:     #dcf0b9;
+  --color-vakantie-text:   #000000;
+
+  --color-flex-bg:         #8cdcb9;
+  --color-flex-text:       #000000;
+
+  --color-examen-bg:       #000000;
+  --color-examen-text:     #ffffff;
+
+  --color-stage-bg:        #8cc8d2;
+  --color-stage-text:      #000000;
+
+  --color-il-bg:           #6991c8;
+  --color-il-text:         #ffffff;
+
+  --color-lesvrij-bg:      #cdd2d2;
+  --color-lesvrij-text:    #000000;
+
+  --color-kz-bg:           #37be87;
+  --color-kz-text:         #ffffff;
+}
+
+.type-les    td:nth-child(n+5) { background-color: var(--color-lesweek-bg);   color: var(--color-lesweek-text); }
+.type-vak    td:nth-child(n+5) { background-color: var(--color-vakantie-bg);  color: var(--color-vakantie-text); }
+.type-flex   td:nth-child(n+5) { background-color: var(--color-flex-bg);      color: var(--color-flex-text); }
+.type-ex     td:nth-child(n+5) { background-color: var(--color-examen-bg);    color: var(--color-examen-text); }
+.type-stage  td:nth-child(n+5) { background-color: var(--color-stage-bg);     color: var(--color-stage-text); }
+.type-il     td:nth-child(n+5) { background-color: var(--color-il-bg);        color: var(--color-il-text); }
+.type-lv     td:nth-child(n+5) { background-color: var(--color-lesvrij-bg);   color: var(--color-lesvrij-text); }
+.type-kz     td:nth-child(n+5) { background-color: var(--color-kz-bg);        color: var(--color-kz-text); }
+
+/* ============================================
+   TITELS & JAREN / MAANDEN
+   ============================================ */
+
+h2 {
+  margin: 0 0 0.5rem;
+}
+
+/* Opleidingstitels: altijd groen #37be87 */
+.opleiding-title {
+  color: #37be87;
+  font-weight: 950;
+}
+
+/* Jaren (kolom 1): ook altijd groen #37be87 */
+tbody td:first-child {
+  color: #37be87;
+  font-weight: 700;
+}
+
+/* Maanden extra vet */
+tbody td:nth-child(2) {
+  font-weight: 600;
+}
+
+/* Zwarte lijnen */
+.year-2025-end td,
+.year-end td {
+  border-bottom: 3px solid #000000 !important;
+}
+	
+	th.col-maand,
+th.col-week {
+  display: none !important;
+}
+	
+	thead th {
+  font-weight: 600; /* i.p.v. 900 */
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="jaarplanning-wrapper">
+
+  
+
+  <!-- ===================================== -->
+  <!-- 2. PEDAGOGIE VAN HET JONGE KIND       -->
+  <!-- ===================================== -->
+
+  <section class="jaarblok jaarblok-pjk">
+
+<h2>Voorbeeldjaarindeling 2025-2026<br>
+  <span class="opleiding-title">Pedagogie van het Jonge Kind</span>
+</h2>
+
+    <div class="table-responsive">
+      <table class="table table-hover">
+        <thead>
+          <tr>
+            <th>&nbsp;</th>
+            <th>Maand</th>
+            <th>Week</th>
+            <th>Week start op</th>
+            <th>Activiteit</th>
+          </tr>
+        </thead>
+        <tbody>
+
+          <!-- ===== 2025 ===== -->
+          <!-- NB: week 38 ontbreekt in de jaarfiguur -->
+
+          <tr class="type-les">
+            <td>2025</td>
+            <td>SEPTEMBER</td>
+            <td>39</td><td>22/09/2025</td><td>Lesweek</td>
+          </tr>
+
+          <tr class="type-les">
+            <td>&nbsp;</td><td>&nbsp;</td>
+            <td>40</td><td>29/09/2025</td><td>Lesweek</td>
+          </tr>
+
+          <tr class="type-les">
+            <td>&nbsp;</td><td>&nbsp;</td>
+            <td>41</td><td>06/10/2025</td><td>Lesweek</td>
+          </tr>
+
+          <tr class="type-les">
+            <td>&nbsp;</td><td>OKTOBER</td>
+            <td>42</td><td>13/10/2025</td><td>Lesweek</td>
+          </tr>
+
+          <tr class="type-les">
+            <td>&nbsp;</td><td>&nbsp;</td>
+            <td>43</td><td>20/10/2025</td><td>Lesweek</td>
+          </tr>
+
+          <tr class="type-vak">
+            <td>&nbsp;</td><td>&nbsp;</td>
+            <td>44</td><td>27/10/2025</td><td>Vakantieweek</td>
+          </tr>
+
+          <tr class="type-les">
+            <td>&nbsp;</td><td>NOVEMBER</td>
+            <td>45</td><td>03/11/2025</td><td>Lesweek</td>
+          </tr>
+
+          <tr class="type-flex">
+            <td>&nbsp;</td><td>&nbsp;</td>
+            <td>46</td><td>10/11/2025</td>
+            <td>Flexweek (les, blok, examens of activiteiten)</td>
+          </tr>
+
+          <tr class="type-ex">
+            <td>&nbsp;</td><td>&nbsp;</td>
+            <td>47</td><td>17/11/2025</td><td>Examenweek</td>
+          </tr>
+
+          <tr class="type-stage">
+            <td>&nbsp;</td><td>&nbsp;</td>
+            <td>48</td><td>24/11/2025</td><td>Stageweek</td>
+          </tr>
+
+          <tr class="type-stage">
+            <td>&nbsp;</td><td>DECEMBER</td>
+            <td>49</td><td>01/12/2025</td><td>Stageweek</td>
+          </tr>
+
+          <tr class="type-stage">
+            <td>&nbsp;</td><td>&nbsp;</td>
+            <td>50</td><td>08/12/2025</td><td>Stageweek</td>
+          </tr>
+
+          <tr class="type-il">
+            <td>&nbsp;</td><td>&nbsp;</td>
+            <td>51</td><td>15/12/2025</td><td>Integratielab-week</td>
+          </tr>
+
+          <tr class="type-vak year-2025-end">
+            <td>&nbsp;</td><td>&nbsp;</td>
+            <td>52</td><td>22/12/2025</td><td>Vakantieweek</td>
+          </tr>
+
+          <!-- ===== 2026 ===== -->
+
+          <tr class="type-vak">
+            <td>2026</td>
+            <td>JANUARI</td>
+            <td>1</td><td>29/12/2025</td><td>Vakantieweek</td>
+          </tr>
+
+          <tr class="type-il">
+            <td>&nbsp;</td><td>&nbsp;</td>
+            <td>2</td><td>05/01/2026</td><td>Integratielab-week</td>
+          </tr>
+
+          <tr class="type-il">
+            <td>&nbsp;</td><td>&nbsp;</td>
+            <td>3</td><td>12/01/2026</td><td>Integratielab-week</td>
+          </tr>
+
+          <tr class="type-ex">
+            <td>&nbsp;</td><td>&nbsp;</td>
+            <td>4</td><td>19/01/2026</td><td>Examenweek</td>
+          </tr>
+
+          <tr class="type-stage">
+            <td>&nbsp;</td><td>&nbsp;</td>
+            <td>5</td><td>26/01/2026</td><td>Stageweek</td>
+          </tr>
+
+          <tr class="type-les">
+            <td>&nbsp;</td><td>FEBRUARI</td>
+            <td>6</td><td>02/02/2026</td><td>Lesweek</td>
+          </tr>
+
+          <tr class="type-les">
+            <td>&nbsp;</td><td>&nbsp;</td>
+            <td>7</td><td>09/02/2026</td><td>Lesweek</td>
+          </tr>
+
+          <tr class="type-kz">
+            <td>&nbsp;</td><td>&nbsp;</td>
+            <td>8</td><td>16/02/2026</td><td>Kamp Zuid of vakantieweek</td>
+          </tr>
+
+          <tr class="type-les">
+            <td>&nbsp;</td><td>&nbsp;</td>
+            <td>9</td><td>23/02/2026</td><td>Lesweek</td>
+          </tr>
+
+          <tr class="type-les">
+            <td>&nbsp;</td><td>MAART</td>
+            <td>10</td><td>02/03/2026</td><td>Lesweek</td>
+          </tr>
+
+          <tr class="type-les">
+            <td>&nbsp;</td><td>&nbsp;</td>
+            <td>11</td><td>09/03/2026</td><td>Lesweek</td>
+          </tr>
+
+          <tr class="type-les">
+            <td>&nbsp;</td><td>&nbsp;</td>
+            <td>12</td><td>16/03/2026</td><td>Lesweek</td>
+          </tr>
+
+          <tr class="type-flex">
+            <td>&nbsp;</td><td>&nbsp;</td>
+            <td>13</td><td>23/03/2026</td><td>Flexweek (les, blok, examens of activiteiten)</td>
+          </tr>
+
+          <tr class="type-ex">
+            <td>&nbsp;</td><td>APRIL</td>
+            <td>14</td><td>30/03/2026</td><td>Examenweek</td>
+          </tr>
+
+          <tr class="type-vak">
+            <td>&nbsp;</td><td>&nbsp;</td>
+            <td>15</td><td>06/04/2026</td><td>Vakantieweek</td>
+          </tr>
+
+          <tr class="type-kz">
+            <td>&nbsp;</td><td>&nbsp;</td>
+            <td>16</td><td>13/04/2026</td><td>Kamp Zuid of vakantieweek</td>
+          </tr>
+
+          <tr class="type-lv">
+            <td>&nbsp;</td><td>&nbsp;</td>
+            <td>17</td><td>20/04/2026</td><td>Lesvrije week</td>
+          </tr>
+
+          <tr class="type-stage">
+            <td>&nbsp;</td><td>MEI</td>
+            <td>18</td><td>27/04/2026</td><td>Stageweek</td>
+          </tr>
+
+          <tr class="type-stage">
+            <td>&nbsp;</td><td>&nbsp;</td>
+            <td>19</td><td>04/05/2026</td><td>Stageweek</td>
+          </tr>
+
+          <tr class="type-stage">
+            <td>&nbsp;</td><td>&nbsp;</td>
+            <td>20</td><td>11/05/2026</td><td>Stageweek</td>
+          </tr>
+
+          <tr class="type-stage">
+            <td>&nbsp;</td><td>&nbsp;</td>
+            <td>21</td><td>18/05/2026</td><td>Stageweek</td>
+          </tr>
+
+          <tr class="type-les">
+            <td>&nbsp;</td><td>&nbsp;</td>
+            <td>22</td><td>25/05/2026</td><td>Lesweek</td>
+          </tr>
+
+          <tr class="type-les">
+            <td>&nbsp;</td><td>JUNI</td>
+            <td>23</td><td>01/06/2026</td><td>Lesweek</td>
+          </tr>
+
+          <tr class="type-les">
+            <td>&nbsp;</td><td>&nbsp;</td>
+            <td>24</td><td>08/06/2026</td><td>Lesweek</td>
+          </tr>
+
+          <tr class="type-ex">
+            <td>&nbsp;</td><td>&nbsp;</td>
+            <td>25</td><td>15/06/2026</td><td>Examenweek</td>
+          </tr>
+
+          <tr class="type-lv">
+            <td>&nbsp;</td><td>&nbsp;</td>
+            <td>26</td><td>22/06/2026</td><td>Lesvrije week</td>
+          </tr>
+
+          <tr class="type-lv">
+            <td>&nbsp;</td><td>&nbsp;</td>
+            <td>27</td><td>29/06/2026</td><td>Lesvrije week</td>
+          </tr>
+
+          <tr class="type-vak">
+            <td>&nbsp;</td><td>JULI</td>
+            <td>28</td><td>06/07/2026</td><td>Vakantieweek</td>
+          </tr>
+
+          <tr class="type-vak">
+            <td>&nbsp;</td><td>&nbsp;</td>
+            <td>29</td><td>13/07/2026</td><td>Vakantieweek</td>
+          </tr>
+
+          <tr class="type-vak">
+            <td>&nbsp;</td><td>&nbsp;</td>
+            <td>30</td><td>20/07/2026</td><td>Vakantieweek</td>
+          </tr>
+
+          <tr class="type-vak">
+            <td>&nbsp;</td><td>&nbsp;</td>
+            <td>31</td><td>27/07/2026</td><td>Vakantieweek</td>
+          </tr>
+
+          <tr class="type-vak">
+            <td>&nbsp;</td><td>AUGUSTUS</td>
+            <td>32</td><td>03/08/2026</td><td>Vakantieweek</td>
+          </tr>
+
+          <tr class="type-vak">
+            <td>&nbsp;</td><td>&nbsp;</td>
+            <td>33</td><td>10/08/2026</td><td>Vakantieweek</td>
+          </tr>
+
+          <tr class="type-ex">
+            <td>&nbsp;</td><td>&nbsp;</td>
+            <td>34</td><td>17/08/2026</td><td>Examenweek</td>
+          </tr>
+
+          <tr class="type-ex">
+            <td>&nbsp;</td><td>&nbsp;</td>
+            <td>35</td><td>24/08/2026</td><td>Examenweek</td>
+          </tr>
+
+          <tr class="type-lv year-end">
+            <td>&nbsp;</td><td>SEPTEMBER</td>
+            <td>36</td><td>31/08/2026</td><td>Lesvrije week</td>
+          </tr>
+
+        </tbody>
+      </table>
+    </div>
+
+    <p>Het academiejaar is opgesplitst in <strong>4 periodes</strong>. Je spreidt je
+       studielast en leert plannen. Je krijgt snelle feedback en een evaluatie op het
+       einde van elke periode.</p>
+    <p><em>Dit is een <strong>voorbeeld</strong> van de jaarplanning. De definitieve jaarplanning
+       kan je als KdG-student terugvinden via het intranet.</em></p>
+
+  </section>
+
+</div>
+
+</body>
+</html>
